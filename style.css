@@ -1,0 +1,441 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --primary-color: #E5AA70;
+    --dark-bg: #000;
+    --light-text: #fff;
+    --dark-text: #050303;
+    --body-bg: #fff;
+    --font-main: 'Mulish', sans-serif;
+    --font-display: "Playwrite DE Grund", cursive;
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    text-transform: capitalize;
+}
+body{
+    font-family: var(--font-main);
+    background-color: var(--body-bg);
+}
+.homepg{
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),url(int.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+}
+.logo{
+    color: var(--light-text);
+    margin-left: 4%;
+    font-size: 30px;
+    font-weight: 600;
+}
+.logo::first-letter{
+    color: var(--primary-color);
+    font-size: 33px;
+}
+.navbar{
+    display: flex;
+    text-align: center;
+    position: fixed;
+    padding: 1% 2%;
+    width: 100%;
+    background-color: rgb(83, 41, 99);
+    transition: background-color 0.4s ease, box-shadow 0.4s ease;
+    z-index: 1;
+    top:0;
+}
+.navbar-items{
+    flex: 1;
+    text-align: right;
+    margin-top: 12px;
+}
+.navbar-items ul{
+    padding: 20px ;
+}
+.navbar-items ul li{
+    list-style: none;
+    display: inline-block;
+}
+.navbar-items ul li a{
+    color: #fff;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 600;
+    padding: 0 16px;
+    letter-spacing: 2px;
+    transition: color 0.3s ease;
+}
+.navbar-items ul li a:hover{
+    color: var(--primary-color);
+}
+.burger{
+    display: none;
+}
+
+.content{
+    width: 80%;
+    top: 50%;
+    left: 50%;
+    transform:translate(-50%,-50%);
+    position: absolute;
+    color: var(--light-text);
+}
+.heading{
+    font-size: 49px;
+    font-family: var(--font-main);
+}
+.heading span{
+    color: var(--primary-color);
+}
+.para{
+    font-size:17px;
+    padding: 14% 0;
+}
+.btn{
+    text-decoration: none;
+    color: var(--dark-text);
+    border: 2px solid var(--primary-color);
+    padding: 15px 13px;
+    font-size: 18px;
+    background-color: azure;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.4s ease, color 0.4s ease;
+}
+.btn:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+.btn:hover{
+    background-color:transparent;
+    color: var(--light-text);
+}
+.navbar.scrolled{
+    background-color: rgb(83, 41, 99);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+/*____Icons____*/
+.icons-col{
+   top: 200px;
+   left: 0%;
+   width: 76px;
+    position: fixed;
+    z-index: 2;
+}
+.icons{
+    display: flex;
+    flex-direction: column;
+    padding: 40% 16%;
+    z-index: 1;
+    position: absolute;
+    background-color: rgb(83, 41, 99); /* Consider making this a variable if used elsewhere */
+}
+.icon i{
+    font-size: 26px;
+    padding: 20px 0;
+    color: var(--dark-text);
+}
+.icon i:hover{
+    cursor: pointer;
+     transform : scale(1.3);
+}
+/*_______About________*/
+.sec{
+    width: 85%;
+    text-align: center;
+    margin: auto;
+    padding: 6% 0 3% 0;
+}
+.sub_heading{
+    display: flex;
+    align-items: center;
+    text-align: left;
+    justify-content: space-around;
+    padding: 3% 0;
+}
+.sub_heading h1, .sub_heading p{
+    width: 50%;
+}
+.box{
+    position: relative;
+}
+.A_box{
+    background-color: #ffddbb;
+    padding: 2%;
+    width: 40%;
+    position: absolute;
+    top: 5em;
+}
+.A_box p{
+    font-size: 15%;
+    padding: 2% 0;
+}
+.btn1{
+    border: 2px solid black;
+}
+.btn1:hover{
+    color: #000;
+}
+/*___Services*/
+.services_box{
+    display: flex;
+    padding-top: 5%;
+}
+.boxes{
+    text-align: left;
+    margin: 0 1%;
+}
+.boxes img{
+    width: 100%;
+}
+.boxes h1{
+    padding: 2% 0;
+}
+.boxes p{
+    font-size: 15px;
+    text-align: left;
+    padding: 2% 0;
+}
+.boxes a{
+    color: var(--primary-color);
+}
+.boxes a:hover{
+    color: #999;
+    letter-spacing: 2px;
+}
+/*___ contact*/
+.contact-sec{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 4%;
+}
+.contact_box{
+    background-image: linear-gradient(rgba(2 10 10/57%),rgba(2 10 10/20%)),url(top-interior-design-companies-dubai-vq-ventiquattro-radisson-sas-residence-dubai-marina-nunziati-esperiri-milano-15bis-1.jpg);
+    border-radius: 20px;
+    width: 45%;
+    padding: 4%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.contact_box h2{
+    color: var(--light-text);
+    padding-bottom: 2%;
+}
+.contact_box input,.contact_box textarea,.contact_box button{
+    width: 90%;
+    outline: none;
+    padding: 12px;
+    margin: 6px 0;
+    text-align: center;
+    border: none;
+    border-radius: 10px;
+}
+.btn2:hover{
+    color: var(--light-text);
+    letter-spacing: 2px;
+    background-color: #999;
+}
+/*____Portfolio____*/
+.gallery-container{
+   display: grid;
+   grid-template-columns:repeat(3, 1fr);
+   grid-template-rows: repeat(3, 1fr);
+    gap: 10px;
+    width: 80%;
+    height: 80%;
+    margin: 3% auto;
+}
+.image{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+.gall{
+    grid-column: 2 /span 1;
+    grid-row: 2 /span 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+.gall h1{
+    margin-bottom: 10px;
+}
+.gall p{
+    color: #666;
+}
+/*____Footer____*/
+.footer{
+    padding: 5% 1%;
+    display: flex;
+    justify-content: center;
+    background-color: #333; /* Darker grey for better contrast */
+    color: var(--light-text);
+}
+.f-box{
+    flex-basis: 21%;
+}
+.f-box li{
+    list-style: none;
+    padding: 7% 0;
+    color: var(--light-text);
+}
+.f-box h2{
+    color: var(--primary-color);
+    padding-bottom: 12px;
+}
+footer{
+    text-align: center;
+    background-color: #333;
+    color: var(--light-text);
+    padding: 10px 0;
+}
+/*____responsiveness____*/
+@media only screen and (max-width: 980px){
+    .box img{
+        width: 90%;
+    }
+    .contact-sec{
+        flex-direction: column;
+    }
+    .contact_box{
+        width: 80%;
+        margin-bottom: 3%;
+    }
+    .footer{
+        justify-content: flex-end;
+    }
+    .f-box{
+        flex-basis: 23%;
+    
+    }
+}
+@media only screen and (max-width: 887px){
+    .navbar-items{
+        position: absolute;
+        background-color: var(--primary-color);
+        height: 100vh;
+        width: 200px;
+        right: -200px; /* Start hidden off-screen */
+        top: 0%;
+        text-align: left;
+        z-index: 2;
+        margin-top: 0;
+        transition: right 0.5s ease-in-out; /* Animate only the 'right' property */
+    }
+    .navbar-items ul li{
+        display: block;
+        padding: 16px 0;
+        margin-left: 15px;
+    }
+    .navbar-items ul{
+        padding-top: 48px;
+        padding-right: 5px;
+    }
+    .navbar-items ul li a{
+        color: var(--dark-text);
+        font-size: 22px;
+        padding: 0 18px;
+    }
+    .navbar-items ul li a:hover{
+        color: var(--light-text);
+        /* border: 2px solid #070707; */ /* Removing border on hover to prevent layout shift */
+    }
+    .burger{
+        display: block;
+        position: absolute;
+        right: 7%;
+        top: 5px;
+        z-index: 3;
+        color: var(--light-text);
+        font-size: 35px;
+    }
+    .h-class{
+        /* This class will slide the menu into view */
+        right: 0;
+    }
+    .v-class{
+        opacity: 0; /* This class hides the burger icon */
+    }
+    /* When the menu is open, make the scrolled navbar transparent */
+    .navbar.menu-open.scrolled {
+        background-color: transparent;
+        box-shadow: none;
+    }
+    .services_box{
+        flex-direction: column;
+    }
+    .boxes{
+        padding-bottom: 5%;
+    }
+    .A_box{
+        width: 62%;
+        top: 2em;
+    }
+    .footer{
+        align-items: center;
+        text-align: center;
+        flex-direction: column;
+    }
+}
+@media only screen and (max-width: 640px){
+    .sub_heading{
+        flex-direction: column;
+    }
+    .sub_heading h1, .sub_heading p{
+        width: 90%;
+    }
+    .gallery-container{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .box{
+        left: 7%;
+    }
+    .A_box{
+        width: 85%;
+    }
+}
+@media only screen and (max-width: 491px){
+    .content{
+        left: 56%;
+    }
+    .heading{
+        font-size: 35px;
+    }
+    .sub_heading p{
+        font-size: 11px;
+    }
+    .A_box p{
+        font-size: 10px;
+    }
+    .A_box button{
+        margin-top: 0;
+        padding: 10px 13px;
+    }
+    .contact_box{
+        width: 90%;
+    }
+    .box{
+        margin-bottom: 5em;
+    }
+}

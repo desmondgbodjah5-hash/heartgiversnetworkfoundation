@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Donate a fund</title>
+  
+  <!-- SEO Optimization: Meta Tags -->
+  <meta name="description" content="Book a personalized interior design consultation with our expert team. Transform your space with our award-winning design services." />
+  <meta name="keywords" content="interior design, consultation, home design, space planning, interior decorator, design services, book appointment" />
+  
+  <!-- Open Graph / Social Media Meta Tags (for better sharing previews) -->
+  <meta property="og:title" content="Book Your Interior Design Consultation" />
+  <meta property="og:description" content="Transform your space with expert design. Schedule a personalized consultation today." />
+  <meta property="og:image" content="https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" /> <!-- Use a relevant image URL -->
+  <meta property="og:url" content="YOUR_WEBSITE_URL/consultation.html" />
+  <meta property="og:type" content="website" />
+
+  <!-- SEO Optimization: Structured Data (Schema.org JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Heart Givers Network Foundation",
+    "description": "Personalized consultation services for interior design, space planning, and style recommendations.",
+    "serviceType": "Home Improvement",
+    "provider": { "@type": "Organization", "name": "Group 23 Interiors" }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: 'Mulish', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: rgb(166, 177, 179);
+    }
+
+    .hero {
+      background: url('img7.jpg') center/cover no-repeat;
+      color: rgb(255, 136, 0);
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 70px;
+      text-transform: uppercase;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin-bottom: 40px;
+    }
+
+    .btn {
+      background-color: #000;
+      color: white;
+      padding: 15px 30px;
+      font-size: 18px;
+      border: none;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #444;
+    }
+
+    .section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    #consultation-form {
+      background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('img7.jpg') center/cover no-repeat;
+      color: white;
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      box-sizing: border-box; /* Ensures padding doesn't affect width */
+    }
+
+    form button {
+      margin-top: 20px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgb(83, 41, 99);
+      margin-top: 40px;
+    }
+
+    /* --- Responsive Design --- */
+
+    /* For tablets and smaller devices */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      .hero p {
+        font-size: 18px;
+      }
+
+      .hero {
+        padding: 80px 20px;
+      }
+
+      .section {
+        padding: 40px 20px;
+      }
+    }
+
+    /* For mobile phones */
+    @media (max-width: 480px) {
+      .hero h1 {
+        font-size: 28px;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+
+      .hero {
+        padding: 60px 15px;
+      }
+
+      .section {
+        padding: 30px 15px;
+      }
+
+      .btn, form button {
+        width: 100%;
+        box-sizing: border-box;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>DONATE FOR Heart Givers Network FOUNDATION</h1>
+    <p>Book a personalized consultation with our award-winning interior design team today.</p>
+    <a href="#consultation-form"><button class="btn">DONATE TO CONTRIBUTE</button></a>
+  </section>
+
+  <!-- About Consultation -->
+  <section class="section">
+    <h2>Items You Can Donate to support our fondation</h2><br>
+    <ul>
+      <li>💰A cash of GHC 20.00 & above.</li>
+      <li>💦Bottle water or bags of sachet water</li>
+      <li>👕Clothes</li>
+      <li>🍒Food items (snacks etc.)</li>
+      <li>📚Stationatries</li>
+      <li>🪥Toiletries (Powder detergents, soap, razor blades etc.)</li>
+      <li>☘️ Slippers and what have you...</li>
+    </ul>
+  </section>
+
+  <!-- Booking Form -->
+  <section class="section" id="consultation-form">
+    <h2>DONATE TO CONTRIBUTE</h2><br>
+    <p>Fill out the form below. We'll get back to you within 24 hours.</p>
+
+    <form id="booking-form"> <!-- Removed action and method for JS handling -->
+      <div class="form-group">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" placeholder="Your full name" required />
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" placeholder="you@example.com" required />
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" placeholder="e.g., +1 123 456 7890" />
+      </div>
+
+      <div class="form-group">
+        <label for="type">Consultation Type:</label>
+        <select id="type">
+          <option>In-Person</option>
+          <option>Virtual (Zoom/Meet)</option>
+          <option>On-Site Visit</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Tell us about your project:</label>
+        <textarea id="message" rows="5" placeholder="Brief description..."></textarea>
+      </div>
+
+      <!-- Security Features: CAPTCHA Placeholder -->
+      <div class="g-recaptcha" data-sitekey="YOUR_RECAPTCHA_SITE_KEY"></div> <!-- Replace with your actual site key -->
+
+      <!-- Message area for form submission feedback -->
+      <div id="form-message" style="margin-top: 15px; font-weight: bold;"></div>
+
+      <button type="submit" class="btn">Submit Request</button>
+    </form>
+  </section>
+
+  <footer>
+    &copy; <span id="copyright-year">2025</span> KD's Tech Consult. All Rights Reserved.
+  </footer>
+
+  <!-- Analytics Integration: Google Analytics (GA4) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script> <!-- Replace G-XXXXXXXXXX with your Measurement ID -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX'); // Replace G-XXXXXXXXXX with your Measurement ID
+  </script>
+
+  <!-- Security Features: CAPTCHA Script (Google reCAPTCHA v2) -->
+  <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+  <script>
+    // Dynamically set the copyright year
+    const copyrightYear = document.getElementById('copyright-year');
+    if (copyrightYear) copyrightYear.textContent = new Date().getFullYear();
+
+    // --- Asynchronous Form Submission ---
+    const form = document.getElementById('booking-form');
+    const formMessage = document.getElementById('form-message');
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault(); // Prevent the default page reload
+
+      const formData = {
+        name: document.getElementById('name').value,
+        email: document.getElementById('email').value,
+        phone: document.getElementById('phone').value,
+        type: document.getElementById('type').value,
+        message: document.getElementById('message').value,
+      };
+
+      formMessage.textContent = 'Submitting...';
+      formMessage.style.color = '#fff';
+
+      try {
+        const response = await fetch('http://localhost:3000/api/submit-consultation', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify(formData),
+        });
+
+        const result = await response.json();
+
+        if (response.ok) {
+          formMessage.textContent = result.message;
+          formMessage.style.color = '#4CAF50'; // Green for success
+          form.reset(); // Clear the form
+        } else {
+          formMessage.textContent = `Error: ${result.error}`;
+          formMessage.style.color = '#F44336'; // Red for error
+        }
+      } catch (error) {
+        console.error('Submission error:', error);
+        formMessage.textContent = 'An unexpected error occurred. Please try again later.';
+        formMessage.style.color = '#F44336';
+      }
+    });
+  </script>
+</body>
+</html>
